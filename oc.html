@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Oil Change Service</title>
+    <style>
+        * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', sans-serif;
+    background: #f4f6f9;
+    color: #333;
+}
+
+/* HERO */
+.hero {
+    height: 80vh;
+    background: linear-gradient(rgba(0,0,0,0.65), rgba(0,0,0,0.65)),
+                url('/pic/romeo-de-la-garza-briones-visY-51H7sY-unsplash.jpg');
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.hero-text {
+    text-align: center;
+    color: white;
+    animation: fadeIn 2s ease-in-out;
+}
+
+.hero-text h1 {
+    font-size: 3rem;
+    letter-spacing: 2px;
+}
+
+.hero-text p {
+    margin-top: 10px;
+    font-size: 1.2rem;
+}
+
+/* ABOUT */
+.about {
+    display: flex;
+    flex-wrap: wrap;
+    padding: 60px 10%;
+    align-items: center;
+    gap: 40px;
+}
+
+.about-text {
+    max-width: 500px;
+}
+
+.about-text h2 {
+    color: #28a745;
+    margin-bottom: 15px;
+}
+
+.about-text p {
+    line-height: 1.6;
+    margin-bottom: 10px;
+}
+
+.about-img img {
+    width: 400px;
+    border-radius: 12px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+}
+
+/* SERVICES */
+.services {
+    text-align: center;
+    padding: 60px 20px;
+    background: white;
+}
+
+.services h2 {
+    margin-bottom: 30px;
+}
+
+.service-container {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.service-box {
+    background: #f9f9f9;
+    padding: 25px;
+    width: 240px;
+    border-radius: 12px;
+    transition: 0.3s;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+}
+
+.service-box:hover {
+    background: #28a745;
+    color: white;
+    transform: translateY(-10px);
+}
+
+/* BENEFITS */
+.benefits {
+    padding: 60px 20px;
+    text-align: center;
+}
+
+.benefit-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 15px;
+    margin-top: 20px;
+}
+
+.benefit-container div {
+    background: #222;
+    color: white;
+    padding: 15px;
+    border-radius: 8px;
+}
+
+/* FOOTER */
+footer {
+    background: #111;
+    color: white;
+    text-align: center;
+    padding: 15px;
+}
+
+/* ANIMATION */
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* RESPONSIVE */
+@media(max-width: 768px) {
+    .about {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .about-img img {
+        width: 100%;
+    }
+
+    .hero-text h1 {
+        font-size: 2.2rem;
+    }
+}
+    </style>
+</head>
+<body>
+
+<!-- HERO -->
+<header class="hero">
+    <div class="hero-text">
+        <h1>Oil Change Service</h1>
+        <p>Keep Your Engine Smooth, Clean, and Efficient</p>
+    </div>
+</header>
+
+<!-- ABOUT -->
+<section class="about">
+    <div class="about-text">
+        <h2>About Oil Change</h2>
+        <p>
+            An oil change is an essential part of vehicle maintenance that involves 
+            replacing old engine oil with fresh, clean oil. This helps lubricate engine 
+            parts, reduce friction, and prevent overheating.
+        </p>
+        <p>
+            Regular oil changes improve engine performance, extend engine life, 
+            and ensure a smooth driving experience.
+        </p>
+    </div>
+    <div class="about-img">
+        <img src="/pic/i-m-zion-wYhLXTpD6-M-unsplash.jpg" alt="Oil Change">
+    </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+    <p>© 2026 Oil Change Project</p>
+</footer>
+
+</body>
+</html>

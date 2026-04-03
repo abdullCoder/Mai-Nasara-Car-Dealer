@@ -1,0 +1,305 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Mainasara Car Dealear ship | Contact Us</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <style>
+      * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    line-height: 1.6;
+    color: #333;
+}
+
+.hero {
+    background: linear-gradient(to right, #000000, #434343);
+    color: white;
+    text-align: center;
+    padding: 120px 20px;
+}
+
+.section {
+    padding: 70px 20px;
+    text-align: center;
+}
+
+.light {
+    background: #f4f4f4;
+}
+
+.center-text {
+    max-width: 800px;
+    margin: 20px auto;
+}
+
+/* Grid Layout */
+.grid-3 {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 25px;
+    margin-top: 40px;
+}
+
+/* Cards */
+.card {
+    background: white;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 8px 25px rgba(0,0,0,0.1);
+}
+
+/* Forms */
+.form {
+    max-width: 700px;
+    margin: 40px auto;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.form input,
+.form select,
+.form textarea {
+    padding: 14px;
+    border-radius: 10px;
+    border: 1px solid #ccc;
+}
+
+.form textarea {
+    height: 120px;
+}
+
+.form button {
+    padding: 15px;
+    border: none;
+    background: #000;
+    color: white;
+    cursor: pointer;
+    border-radius: 10px;
+}
+
+.form button:hover {
+    background: #444;
+}
+
+/* Map */
+.map-box {
+    margin-top: 20px;
+    height: 250px;
+    background: #ddd;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* FAQ */
+.faq-item {
+    margin: 20px auto;
+    max-width: 800px;
+}
+
+/* Emergency */
+.emergency {
+    background: red;
+    color: white;
+}
+
+/* Newsletter */
+.newsletter {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    margin-top: 20px;
+}
+
+.newsletter input {
+    padding: 10px;
+    width: 250px;
+    border-radius: 10px;
+}
+
+.newsletter button {
+    padding: 10px 20px;
+    background: black;
+    color: white;
+    border: none;
+    border-radius: 10px;
+}
+
+/* Social */
+.social a {
+    margin: 10px;
+    text-decoration: none;
+    font-weight: bold;
+    color: black;
+}
+
+.contact-info{
+    display: flex;
+    width: 100vw;
+}
+
+.contact-section{
+    width: 33%;
+
+}
+    </style>
+</head>
+<body>
+
+<!-- HERO SECTION -->
+<section class="hero">
+    <h1>Contact Mainasara Car Dealership</h1>
+    <p>Your journey to the perfect car starts here.</p>
+</section>
+
+<!-- GENERAL CONTACT -->
+<section class="section">
+    <h2>Send Us a Message</h2>
+    <form class="form" action="https://api.web3forms.com/submit" method="POST" class="form">
+        <input type="hidden" name="access_key" value="15208998-b9d4-46f7-a59e-0e5330d1752d">
+        <input type="text" placeholder="Full Name" name="name" required>
+        <input type="email" placeholder="Email Address" name="email" required>
+        <input type="tel" placeholder="Phone Number" name="Phone Number" required>
+        <select>
+            <option>Select Inquiry Type</option>
+            <option>New Car Purchase</option>
+            <option>Used Car Inquiry</option>
+            <option>Service Booking</option>
+            <option>Financing</option>
+        </select>
+        <textarea placeholder="Write your message here..." required></textarea>
+        <button type="submit">Submit Message</button>
+    </form>
+</section>
+
+<!-- SALES TEAM -->
+<section class="section light">
+    <h2>Our Sales Department</h2>
+    <div class="grid-3">
+        <div class="card">
+            <h3>Premium Sales Manager</h3>
+            <p>Email: mujaheedsm2015@gmail.com</p>
+            <p>Phone: 07033333911</p>
+        </div>
+        <div class="card">
+            <h3>Luxury SUV Specialist</h3>
+            <p>Email: mujaheedsm2015@gmail.com</p>
+            <p>Phone: 07033333911</p>
+        </div>
+        <div class="card">
+            <h3>Electric Vehicles Expert</h3>
+            <p>Email: Mujaheedsm2015@gmail.com</p>
+            <p>Phone: 07033333911</p>
+        </div>
+    </div>
+</section>
+
+<!-- SERVICE CENTER -->
+<section class="section">
+    <h2>Service & Maintenance Center</h2>
+    <div class="grid-3">
+        <div class="card">Oil Change & Maintenance</div>
+        <div class="card">Engine Diagnostics</div>
+        <div class="card">Luxury Interior Care</div>
+    </div>
+</section>
+
+<!-- FINANCING HELP -->
+<section class="section light">
+    <h2>Financing & Insurance Assistance</h2>
+    <p class="center-text">
+        Our finance experts are available to guide you through loan approvals,
+        leasing options, and insurance partnerships.
+    </p>
+</section>
+
+<!-- TEST DRIVE BOOKING -->
+<section class="section">
+    <h2>Book a Test Drive</h2>
+    <form class="form" action="https://api.web3forms.com/submit" method="POST">
+        <input type="hidden" name="access_key" value="15208998-b9d4-46f7-a59e-0e5330d1752d">
+
+        <input type="text" placeholder="Full Name" required name="name" required>
+        <input type="email" placeholder="Email" name="email" required>
+        <input type="date" name="date" required>
+        <input type="time" name="time" required>
+        <textarea placeholder="Preferred Car Model"  name="message" required></textarea>
+        <button type="submit">Schedule Test Drive</button>
+    </form>
+</section>
+<div class="contact-info">
+    
+    <!-- LOCATION MAP -->
+    <section class="section light contact-section">
+        <h2>Visit Our Showroom</h2>
+        <div class="map">
+            <p>📍 No 10 Alwa'u Close Gra Zarai</p>
+            <div class="map-box">Google Map Placeholder</div>
+        </div>
+    </section>
+
+    <!-- WORKING HOURS -->
+    <section class="section contact-section">
+        <h2>Working Hours</h2>
+        <div class="hours">
+            <p>Monday - Friday: 9:00 AM – 8:00 PM</p>
+            <p>Saturday: 10:00 AM – 6:00 PM</p>
+            <p>Sunday: Closed</p>
+        </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="section light contact-section">
+        <h2>Frequently Asked Questions</h2>
+        <div class="faq">
+            <div class="faq-item">
+                <h4>Do you offer financing?</h4>
+                <p>Yes, we provide flexible financing and leasing options.</p>
+            </div>
+            <div class="faq-item">
+                <h4>Can I trade in my old car?</h4>
+                <p>Absolutely. We provide competitive trade-in valuations.</p>
+            </div>
+            <div class="faq-item">
+                <h4>Do you sell certified used vehicles?</h4>
+                <p>Yes, all used vehicles undergo strict inspection.</p>
+            </div>
+        </div>
+    </section>
+
+</div>
+<!-- ROADSIDE ASSISTANCE -->
+<section class="section emergency">
+    <h2>24/7 Emergency Roadside Assistance</h2>
+    <p>Call us anytime: 07033333911</p>
+</section>
+
+<!-- NEWSLETTER -->
+<section class="section light">
+    <h2>Subscribe to Our Newsletter</h2>
+    <form class="newsletter">
+        <input type="email" placeholder="Enter your email">
+        <button>Subscribe</button>
+    </form>
+</section>
+
+<!-- SOCIAL -->
+<section class="section">
+    <h2>Follow Us</h2>
+    <div class="social">
+        <a href="#">Facebook</a>
+        <a href="#">Instagram</a>
+        <a href="#">YouTube</a>
+        <a href="#">LinkedIn</a>
+    </div>
+</section>
+
+</body>
+</html>

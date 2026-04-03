@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mercedes S-Class Showcase</title>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Roboto', sans-serif;
+            background: #0f0f0f;
+            color: #fff;
+        }
+
+        .container {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 80px;
+            max-width: 1200px;
+            margin: auto;
+            background: linear-gradient(135deg, #1c1c1c, #0a0a0a);
+            border-radius: 30px;
+            box-shadow: 0 20px 60px rgba(0,0,0,0.8);
+            overflow: hidden;
+        }
+
+        .content {
+            max-width: 55%;
+            animation: fadeInLeft 1s ease-out forwards;
+        }
+
+        .content h1 {
+            font-family: 'Playfair Display', serif;
+            font-size: 4rem;
+            margin-bottom: 20px;
+            color: #e6e6e6;
+            letter-spacing: 2px;
+            text-shadow: 2px 2px 8px rgba(0,0,0,0.6);
+        }
+
+        .content p {
+            font-size: 1.3rem;
+            line-height: 1.8;
+            margin-bottom: 40px;
+            color: #ccc;
+            text-shadow: 1px 1px 4px rgba(0,0,0,0.5);
+        }
+
+        .specs {
+            display: flex;
+            gap: 25px;
+            flex-wrap: wrap;
+        }
+
+        .specs div {
+            background: rgba(255, 255, 255, 0.08);
+            padding: 20px 25px;
+            border-radius: 15px;
+            text-align: center;
+            min-width: 130px;
+            transition: transform 0.3s, background 0.3s, box-shadow 0.3s;
+        }
+
+        .specs div:hover {
+            transform: translateY(-10px) scale(1.05);
+            background: rgba(255, 255, 255, 0.2);
+            box-shadow: 0 10px 20px rgba(255,255,255,0.2);
+        }
+
+        .specs h3 {
+            font-size: 1.2rem;
+            margin-bottom: 5px;
+            color: #00d4ff;
+        }
+
+        .specs p {
+            font-size: 1rem;
+        }
+
+        .image {
+            max-width: 45%;
+            text-align: right;
+            animation: fadeInRight 1s ease-out forwards;
+        }
+
+        .image img {
+            width: 100%;
+            border-radius: 25px;
+            box-shadow: 0 20px 50px rgba(0,0,0,0.7);
+            transition: transform 0.5s, box-shadow 0.5s;
+        }
+
+        .image img:hover {
+            transform: scale(1.05) rotate(0.5deg);
+            box-shadow: 0 30px 60px rgba(0,212,255,0.4);
+        }
+
+        /* Animations */
+        @keyframes fadeInLeft {
+            0% {opacity: 0; transform: translateX(-50px);}
+            100% {opacity: 1; transform: translateX(0);}
+        }
+
+        @keyframes fadeInRight {
+            0% {opacity: 0; transform: translateX(50px);}
+            100% {opacity: 1; transform: translateX(0);}
+        }
+
+        /* Responsive */
+        @media (max-width: 900px) {
+            .container {
+                flex-direction: column-reverse;
+                padding: 40px;
+                border-radius: 20px;
+            }
+
+            .content, .image {
+                max-width: 100%;
+                text-align: center;
+            }
+
+            .image {
+                margin-bottom: 30px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <div class="content">
+            <h1>Mercedes S-Class</h1>
+            <p>The Mercedes S-Class represents the pinnacle of luxury and innovation. Combining advanced safety technology, exquisite interior comfort, and a smooth yet powerful drive, it sets the standard for executive sedans worldwide. Every detail is crafted for elegance and performance.</p>
+            
+            <div class="specs">
+                <div>
+                    <h3>0-100 km/h</h3>
+                    <p>4.9 sec</p>
+                </div>
+                <div>
+                    <h3>Top Speed</h3>
+                    <p>250 km/h</p>
+                </div>
+                <div>
+                    <h3>Power</h3>
+                    <p>496 HP</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="image">
+            <img src="/pic/samuele-errico-piccarini-FMbWFDiVRPs-unsplash.jpg" alt="Mercedes S-Class">
+        </div>
+    </div>
+
+</body>
+</html>

@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Porsche Taycan - Ultimate Showcase</title>
+<link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
+<style>
+/* Reset */
+* { margin:0; padding:0; box-sizing:border-box; }
+body {
+    font-family: 'Roboto', sans-serif;
+    background: radial-gradient(circle at top left, #000000, #080808);
+    color: #fff;
+    overflow-x: hidden;
+}
+
+/* Container */
+.container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    max-width: 1300px;
+    margin: 100px auto;
+    padding: 80px;
+    background: linear-gradient(145deg, #111111, #1a1a1a);
+    border-radius: 40px;
+    box-shadow: 0 40px 160px rgba(0,0,0,0.9);
+    position: relative;
+    overflow: hidden;
+}
+
+/* Glowing circles */
+.glow-circle {
+    position: absolute;
+    border-radius: 50%;
+    filter: blur(200px);
+    opacity: 0.2;
+    animation: float 15s linear infinite alternate;
+    z-index: 0;
+}
+.glow-circle.one { width: 600px; height: 600px; background: #ff0000; top: -200px; right: -250px; }
+.glow-circle.two { width: 400px; height: 400px; background: #00ffff; bottom: -150px; left: -200px; }
+.glow-circle.three { width: 300px; height: 300px; background: #ffffff; top: 50%; left: 30%; }
+
+@keyframes float {
+    0% { transform: translateY(0) rotate(0deg);}
+    50% { transform: translateY(40px) rotate(180deg);}
+    100% { transform: translateY(0) rotate(360deg);}
+}
+
+/* Content */
+.content {
+    max-width: 55%;
+    z-index: 1;
+    animation: fadeInLeft 1.5s ease forwards;
+}
+
+.content h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: 4.5rem;
+    color: #ff0000;
+    margin-bottom: 25px;
+    text-shadow: 2px 2px 25px rgba(0,0,0,0.8);
+}
+
+.content p {
+    font-size: 1.4rem;
+    line-height: 1.9;
+    margin-bottom: 50px;
+    color: #d0d0d0;
+}
+
+.specs {
+    display: flex;
+    gap: 30px;
+    flex-wrap: wrap;
+}
+
+.specs div {
+    background: rgba(255,0,0,0.07);
+    padding: 25px 30px;
+    border-radius: 20px;
+    min-width: 150px;
+    text-align: center;
+    transition: all 0.5s ease;
+    cursor: pointer;
+}
+
+.specs div:hover {
+    transform: translateY(-15px) scale(1.08);
+    background: rgba(255,0,0,0.3);
+    box-shadow: 0 20px 50px rgba(255,0,0,0.5);
+}
+
+.specs h3 { font-size: 1.3rem; margin-bottom: 8px; color: #ff0000; }
+.specs p { font-size: 1.05rem; color: #fff; }
+
+/* Image */
+.image {
+    max-width: 45%;
+    text-align: right;
+    z-index: 1;
+    animation: fadeInRight 1.5s ease forwards;
+    position: relative;
+}
+
+.image img {
+    width: 100%;
+    border-radius: 30px;
+    box-shadow: 0 35px 150px rgba(0,0,0,0.9);
+    transition: transform 0.8s, box-shadow 0.8s;
+}
+
+.image img:hover {
+    transform: scale(1.12) rotate(0.7deg);
+    box-shadow: 0 50px 180px rgba(255,0,0,0.7);
+}
+
+/* Particles */
+.particle {
+    position: absolute;
+    border-radius: 50%;
+    background: #ff0000;
+    opacity: 0.25;
+    pointer-events: none;
+    z-index: 0;
+    animation: drift linear infinite;
+}
+
+@keyframes drift {
+    0% { transform: translateY(0) translateX(0); opacity:0.25; }
+    50% { transform: translateY(-120px) translateX(60px); opacity:0.5; }
+    100% { transform: translateY(0) translateX(0); opacity:0.25; }
+}
+
+/* Animations */
+@keyframes fadeInLeft { 0% {opacity:0; transform:translateX(-80px);} 100% {opacity:1; transform:translateX(0);} }
+@keyframes fadeInRight { 0% {opacity:0; transform:translateX(80px);} 100% {opacity:1; transform:translateX(0);} }
+
+/* Responsive */
+@media (max-width: 1000px){
+    .container { flex-direction: column-reverse; padding: 50px; border-radius: 25px; }
+    .content, .image { max-width: 100%; text-align: center; }
+    .image { margin-bottom: 40px; }
+}
+</style>
+</head>
+<body>
+
+<div class="container">
+    <!-- Glowing circles -->
+    <div class="glow-circle one"></div>
+    <div class="glow-circle two"></div>
+    <div class="glow-circle three"></div>
+
+    <!-- Content -->
+    <div class="content">
+        <h1>Porsche Taycan</h1>
+        <p>The Porsche Taycan redefines electric performance with precision engineering, futuristic design, and breathtaking acceleration. Every curve and detail radiates sportiness and luxury. Experience the ultimate driving pleasure with zero emissions and maximum thrill.</p>
+        <div class="specs">
+            <div><h3>0-100 km/h</h3><p>3.2 sec</p></div>
+            <div><h3>Top Speed</h3><p>260 km/h</p></div>
+            <div><h3>Power</h3><p>761 HP</p></div>
+            <div><h3>Range</h3><p>450 km</p></div>
+        </div>
+    </div>
+
+    <!-- Image -->
+    <div class="image">
+        <img src="/pic/samuel-hagger-Zn3Fnrt5dvk-unsplash.jpg" alt="Porsche Taycan">
+    </div>
+</div>
+
+<script>
+// Particle effect JS
+const container = document.querySelector('.container');
+function createParticles(count){
+    for(let i=0;i<count;i++){
+        let particle = document.createElement('div');
+        particle.classList.add('particle');
+        particle.style.width = `${Math.random()*6+2}px`;
+        particle.style.height = particle.style.width;
+        particle.style.top = `${Math.random()*container.offsetHeight}px`;
+        particle.style.left = `${Math.random()*container.offsetWidth}px`;
+        particle.style.animationDuration = `${Math.random()*12+5}s`;
+        container.appendChild(particle);
+    }
+}
+createParticles(60);
+</script>
+
+</body>
+</html>

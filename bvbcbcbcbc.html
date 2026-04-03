@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ferrari SF90 Showcase</title>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&family=Orbitron:wght@500;700&display=swap" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Roboto', sans-serif;
+            background: #111;
+            color: #fff;
+        }
+
+        .container {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 80px;
+            max-width: 1200px;
+            margin: auto;
+            background: linear-gradient(135deg, #ff1c1c, #8b0000);
+            border-radius: 30px;
+            box-shadow: 0 15px 40px rgba(0,0,0,0.6);
+            overflow: hidden;
+        }
+
+        .content {
+            max-width: 55%;
+            animation: fadeInLeft 1s ease-out forwards;
+        }
+
+        .content h1 {
+            font-family: 'Orbitron', sans-serif;
+            font-size: 4rem;
+            margin-bottom: 20px;
+            letter-spacing: 3px;
+            text-shadow: 2px 2px 5px rgba(0,0,0,0.5);
+        }
+
+        .content p {
+            font-size: 1.3rem;
+            line-height: 1.8;
+            margin-bottom: 40px;
+            text-shadow: 1px 1px 3px rgba(0,0,0,0.3);
+        }
+
+        .specs {
+            display: flex;
+            gap: 25px;
+            flex-wrap: wrap;
+        }
+
+        .specs div {
+            background: rgba(255, 255, 255, 0.15);
+            padding: 20px 25px;
+            border-radius: 15px;
+            text-align: center;
+            min-width: 130px;
+            transition: transform 0.3s, background 0.3s;
+        }
+
+        .specs div:hover {
+            transform: translateY(-10px);
+            background: rgba(255, 255, 255, 0.3);
+        }
+
+        .specs h3 {
+            font-size: 1.2rem;
+            margin-bottom: 5px;
+            color: #ffd700;
+        }
+
+        .specs p {
+            font-size: 1rem;
+        }
+
+        .image {
+            max-width: 45%;
+            text-align: right;
+            animation: fadeInRight 1s ease-out forwards;
+        }
+
+        .image img {
+            width: 100%;
+            border-radius: 25px;
+            box-shadow: 0 15px 30px rgba(0,0,0,0.7);
+            transition: transform 0.5s, box-shadow 0.5s;
+        }
+
+        .image img:hover {
+            transform: scale(1.05) rotate(1deg);
+            box-shadow: 0 25px 50px rgba(0,0,0,0.8);
+        }
+
+        /* Animations */
+        @keyframes fadeInLeft {
+            0% {opacity: 0; transform: translateX(-50px);}
+            100% {opacity: 1; transform: translateX(0);}
+        }
+
+        @keyframes fadeInRight {
+            0% {opacity: 0; transform: translateX(50px);}
+            100% {opacity: 1; transform: translateX(0);}
+        }
+
+        /* Responsive */
+        @media (max-width: 900px) {
+            .container {
+                flex-direction: column-reverse;
+                padding: 40px;
+                border-radius: 20px;
+            }
+
+            .content, .image {
+                max-width: 100%;
+                text-align: center;
+            }
+
+            .image {
+                margin-bottom: 30px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <div class="content">
+            <h1>Ferrari SF90</h1>
+            <p>The Ferrari SF90 Stradale is the ultimate hybrid supercar. With a 4.0L V8 twin-turbo engine paired with three electric motors, it delivers an astonishing 1000 horsepower, reaching 0-100 km/h in just 2.5 seconds. Experience the perfect harmony of power, technology, and Italian design.</p>
+            
+            <div class="specs">
+                <div>
+                    <h3>0-100 km/h</h3>
+                    <p>2.5 sec</p>
+                </div>
+                <div>
+                    <h3>Top Speed</h3>
+                    <p>340 km/h</p>
+                </div>
+                <div>
+                    <h3>Power</h3>
+                    <p>1000 HP</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="image">
+            <img src="/pic/cash-macanaya-xlrESL6YG6I-unsplash.jpg" alt="Ferrari SF90">
+        </div>
+    </div>
+
+</body>
+</html>

@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ultimate Car Purchase</title>
+<style>
+    * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background: #0f0f0f;
+    color: white;
+}
+
+.car-section {
+    width: 100%;
+}
+
+/* Hero */
+.hero {
+    text-align: center;
+    padding: 120px 20px;
+    background: linear-gradient(135deg, #111, #222);
+}
+
+.hero h1 {
+    font-size: 48px;
+    margin-bottom: 20px;
+}
+
+.hero p {
+    font-size: 20px;
+    margin-bottom: 30px;
+}
+
+.hero button {
+    padding: 15px 40px;
+    font-size: 16px;
+    border: none;
+    background: #ff3c00;
+    color: white;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+/* Car Image */
+.car-image img {
+    width: 100%;
+    display: block;
+}
+
+/* Blocks */
+.block {
+    padding: 80px 10%;
+    text-align: center;
+}
+
+.dark {
+    background: #181818;
+}
+
+.block h2 {
+    font-size: 36px;
+    margin-bottom: 40px;
+}
+
+/* Grid */
+.grid-3 {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 25px;
+}
+
+.card {
+    background: #222;
+    padding: 30px;
+    border-radius: 10px;
+    transition: 0.3s;
+}
+
+.card:hover {
+    background: #ff3c00;
+}
+
+/* Specs */
+.spec-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px;
+}
+
+/* Gallery */
+.gallery {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 20px;
+}
+
+.gallery img {
+    width: 100%;
+    border-radius: 10px;
+}
+
+/* Pricing */
+.pricing .price {
+    font-size: 50px;
+    margin: 30px 0;
+    color: #ff3c00;
+}
+
+.pricing button {
+    padding: 15px 40px;
+    background: #ff3c00;
+    border: none;
+    color: white;
+    font-size: 16px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+/* Buy Form */
+.buy-form {
+    max-width: 600px;
+    margin: auto;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.buy-form input,
+.buy-form select,
+.buy-form textarea {
+    padding: 15px;
+    border-radius: 5px;
+    border: none;
+    font-size: 16px;
+}
+
+.buy-form textarea {
+    height: 120px;
+}
+
+.buy-form button {
+    padding: 15px;
+    background: #ff3c00;
+    border: none;
+    font-size: 16px;
+    color: white;
+    border-radius: 5px;
+    cursor: pointer;
+}
+</style>
+</head>
+<body>
+
+<section class="car-section">
+
+    <!-- Hero -->
+    <div class="hero">
+        <h1>The Longest Luxury Car Experience</h1>
+        <p>Power. Luxury. Innovation. Own the road like never before.</p>
+        <a href=""><button>Buy This Car</button></a>
+    </div>
+
+    <!-- Car Image -->
+    <div class="car-image">
+        <img src="/pic/david-von-diemar-eLgKkKAnA4g-unsplash.jpg" alt="Luxury Car">
+    </div>
+
+    <!-- Features -->
+    <div class="block">
+        <h2>Premium Features</h2>
+        <div class="grid-3">
+            <div class="card">Twin Turbo Engine</div>
+            <div class="card">Autonomous Driving Mode</div>
+            <div class="card">Luxury Leather Interior</div>
+            <div class="card">Panoramic Sunroof</div>
+            <div class="card">AI Voice Assistant</div>
+            <div class="card">360° Camera System</div>
+        </div>
+    </div>
+
+    <!-- Specifications -->
+    <div class="block dark">
+        <h2>Technical Specifications</h2>
+        <div class="spec-grid">
+            <div>Engine: 6.5L V12</div>
+            <div>Horsepower: 950 HP</div>
+            <div>Top Speed: 350 km/h</div>
+            <div>0-100 km/h: 2.5 sec</div>
+            <div>Transmission: 8-Speed Automatic</div>
+            <div>Fuel Type: Hybrid</div>
+            <div>Drive Type: AWD</div>
+            <div>Seating Capacity: 5</div>
+        </div>
+    </div>
+
+    <!-- Gallery -->
+    <div class="block">
+        <h2>Car Gallery</h2>
+        <div class="gallery">
+            <img src="/pic/dhiva-krishna-X16zXcbxU4U-unsplash.jpg">
+            <img src="/pic/felipe-simo-HBop_t9V9kM-unsplash.jpg">
+            <img src="/pic/joey-banks-YApiWyp0lqo-unsplash.jpg">
+            <img src="/pic/wes-tindel-3Ak0LH9Ji_k-unsplash.jpg">
+        </div>
+    </div>
+
+    <!-- Pricing -->
+    <div class="block pricing">
+        <h2>Exclusive Pricing</h2>
+        <p class="price">$1,250,000</p>
+        <button>Reserve Now</button>
+    </div>
+
+    <!-- Buy Form -->
+    <div class="block dark">
+        <h2>Purchase This Car</h2>
+        <form class="buy-form">
+            <input type="text" placeholder="Full Name" required>
+            <input type="email" placeholder="Email Address" required>
+            <input type="tel" placeholder="Phone Number" required>
+            <select required>
+                <option value="">Select Color</option>
+                <option>Black</option>
+                <option>White</option>
+                <option>Red</option>
+                <option>Silver</option>
+            </select>
+            <textarea placeholder="Additional Requests"></textarea>
+            <button type="submit">Complete Purchase</button>
+        </form>
+    </div>
+
+</section>
+
+</body>
+</html>

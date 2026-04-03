@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Lamborghini Aventador</title>
+    <style>
+        * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', sans-serif;
+    background: #0f172a;
+    color: #fff;
+}
+
+/* HERO */
+.hero {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 80px 10%;
+    flex-wrap: wrap;
+}
+
+.hero-text {
+    max-width: 500px;
+    animation: fadeInLeft 1.5s ease;
+}
+
+.hero-text h1 {
+    font-size: 3rem;
+    color: #facc15;
+    margin-bottom: 15px;
+}
+
+.hero-text p {
+    line-height: 1.6;
+    margin-bottom: 10px;
+    color: #ddd;
+}
+
+.hero-img img {
+    width: 450px;
+    border-radius: 15px;
+    box-shadow: 0 15px 40px rgba(0,0,0,0.6);
+    animation: fadeInRight 1.5s ease;
+}
+
+/* FEATURES */
+.features {
+    padding: 60px 20px;
+    text-align: center;
+    background: #111827;
+}
+
+.features h2 {
+    margin-bottom: 30px;
+    color: #facc15;
+}
+
+.feature-container {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.feature-box {
+    background: #1f2933;
+    padding: 25px;
+    width: 220px;
+    border-radius: 12px;
+    transition: 0.3s;
+}
+
+.feature-box:hover {
+    background: #facc15;
+    color: black;
+    transform: translateY(-10px);
+}
+
+/* PERFORMANCE */
+.performance {
+    padding: 60px 20px;
+    text-align: center;
+}
+
+.performance h2 {
+    color: #facc15;
+    margin-bottom: 15px;
+}
+
+.performance p {
+    max-width: 700px;
+    margin: auto;
+    line-height: 1.6;
+    color: #ccc;
+}
+
+/* FOOTER */
+footer {
+    background: #020617;
+    text-align: center;
+    padding: 15px;
+    color: #aaa;
+}
+
+/* ANIMATIONS */
+@keyframes fadeInLeft {
+    from {
+        opacity: 0;
+        transform: translateX(-50px);
+    }
+    to {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+
+@keyframes fadeInRight {
+    from {
+        opacity: 0;
+        transform: translateX(50px);
+    }
+    to {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+
+/* RESPONSIVE */
+@media(max-width: 768px) {
+    .hero {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .hero-img img {
+        width: 100%;
+        margin-top: 20px;
+    }
+
+    .hero-text h1 {
+        font-size: 2.2rem;
+    }
+}
+    </style>
+</head>
+<body>
+
+<!-- HERO / ABOUT -->
+<section class="hero">
+    <div class="hero-text">
+        <h1>Lamborghini Aventador</h1>
+        <p>
+            The Lamborghini Aventador is a masterpiece of Italian engineering, 
+            combining extreme performance with bold and aggressive design.
+        </p>
+        <p>
+            Known for its powerful V12 engine and futuristic styling, 
+            it delivers an unforgettable driving experience.
+        </p>
+    </div>
+
+    <div class="hero-img">
+        <img src="/pic/eric-soubeyrand-de-saint-prix-CUAcqn9ag8w-unsplash.jpg" alt="Lamborghini Aventador">
+    </div>
+</section>
+
+<!-- FEATURES -->
+<section class="features">
+    <h2>Key Features</h2>
+    <div class="feature-container">
+
+        <div class="feature-box">
+            <h3>V12 Engine</h3>
+            <p>Produces incredible power and speed.</p>
+        </div>
+
+        <div class="feature-box">
+            <h3>Top Speed</h3>
+            <p>Over 350 km/h for extreme performance.</p>
+        </div>
+
+        <div class="feature-box">
+            <h3>Design</h3>
+            <p>Sharp, aerodynamic, and futuristic body.</p>
+        </div>
+
+        <div class="feature-box">
+            <h3>Acceleration</h3>
+            <p>0–100 km/h in under 3 seconds.</p>
+        </div>
+
+    </div>
+</section>
+
+<!-- PERFORMANCE -->
+<section class="performance">
+    <h2>Performance & Experience</h2>
+    <p>
+        The Aventador delivers unmatched performance with advanced aerodynamics 
+        and cutting-edge technology. Its roaring engine and responsive handling 
+        make it one of the most exciting supercars in the world.
+    </p>
+</section>
+
+<!-- FOOTER -->
+<footer>
+    <p>© 2026 Lamborghini Aventador Project</p>
+</footer>
+
+</body>
+</html>

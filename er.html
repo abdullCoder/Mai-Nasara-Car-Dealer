@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>About Engine Repair</title>
+    <style>
+        * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', sans-serif;
+    background: #f4f6f9;
+    color: #333;
+}
+
+/* HERO */
+.hero {
+    height: 80vh;
+    background: linear-gradient(rgba(0,0,0,0.65), rgba(0,0,0,0.65)),
+                url('/pic/olav-tvedt-6lSBynPRaAQ-unsplash.jpg');
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.hero-text {
+    text-align: center;
+    color: white;
+    animation: fadeIn 2s ease-in-out;
+}
+
+.hero-text h1 {
+    font-size: 3.2rem;
+    letter-spacing: 2px;
+}
+
+.hero-text p {
+    margin-top: 10px;
+    font-size: 1.2rem;
+}
+
+/* ABOUT */
+.about {
+    display: flex;
+    flex-wrap: wrap;
+    padding: 60px 10%;
+    align-items: center;
+    gap: 40px;
+}
+
+.about-img img {
+    width: 400px;
+    border-radius: 12px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+}
+
+.about-text {
+    max-width: 500px;
+}
+
+.about-text h2 {
+    color: #ff6600;
+    margin-bottom: 15px;
+}
+
+.about-text p {
+    line-height: 1.6;
+    margin-bottom: 10px;
+}
+
+/* SERVICES */
+.services {
+    text-align: center;
+    padding: 60px 20px;
+    background: white;
+}
+
+.services h2 {
+    margin-bottom: 30px;
+}
+
+.service-container {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.service-box {
+    background: #f9f9f9;
+    padding: 25px;
+    width: 250px;
+    border-radius: 12px;
+    transition: 0.3s;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+}
+
+.service-box:hover {
+    background: #ff6600;
+    color: white;
+    transform: translateY(-10px);
+}
+
+/* WHY */
+.why {
+    padding: 60px 20px;
+    text-align: center;
+}
+
+.why-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 15px;
+    margin-top: 20px;
+}
+
+.why-container div {
+    background: #222;
+    color: white;
+    padding: 15px;
+    border-radius: 8px;
+}
+
+/* FOOTER */
+footer {
+    background: #111;
+    color: white;
+    text-align: center;
+    padding: 15px;
+}
+
+/* ANIMATION */
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* RESPONSIVE */
+@media(max-width: 768px) {
+    .about {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .about-img img {
+        width: 100%;
+    }
+
+    .hero-text h1 {
+        font-size: 2.3rem;
+    }
+}
+    </style>
+</head>
+<body>
+
+<!-- HERO SECTION -->
+<header class="hero">
+    <div class="hero-text">
+        <h1>Engine Repair</h1>
+        <p>Professional Care for Maximum Engine Performance</p>
+    </div>
+</header>
+
+<!-- ABOUT SECTION -->
+<section class="about">
+    <div class="about-img">
+        <img src="/pic/kate-ibragimova-bEGTsOCnHro-unsplash.jpg" alt="Engine">
+    </div>
+    <div class="about-text">
+        <h2>About Engine Repair</h2>
+        <p>
+            Engine repair is the process of diagnosing and fixing problems
+            in a vehicle’s engine to ensure it runs efficiently and safely.
+            Skilled technicians use modern tools to detect faults and restore performance.
+        </p>
+        <p>
+            Regular maintenance and timely repairs help extend engine life,
+            improve fuel efficiency, and prevent costly breakdowns.
+        </p>
+    </div>
+</section>
+
+
+<!-- FOOTER -->
+<footer>
+    <p>© 2026 Engine Repair Project</p>
+</footer>
+
+</body>
+</html>

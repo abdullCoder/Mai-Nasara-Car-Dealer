@@ -1,0 +1,307 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>World's Largest Car Shop</title>
+<style>
+    * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background: #111;
+    color: white;
+}
+
+/* HERO */
+.hero {
+    height: 90vh;
+    background: linear-gradient(to right, #000000, #1f1f1f);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 20px;
+}
+
+.hero h1 {
+    font-size: 50px;
+    margin-bottom: 20px;
+}
+
+.hero button {
+    padding: 15px 30px;
+    background: red;
+    border: none;
+    color: white;
+    cursor: pointer;
+    font-size: 18px;
+    border-radius: 10px;
+}
+
+/* FILTERS */
+.filters {
+    padding: 60px 20px;
+    text-align: center;
+    border-radius: 10px;
+    background: #1a1a1a;
+}
+
+.filter-grid {
+    margin-top: 30px;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 15px;
+    border-radius: 10px;
+}
+
+.filter-grid select,
+.search-btn {
+    padding: 12px;
+    border-radius: 10px;
+    border: none;
+}
+
+.search-btn {
+    background: red;
+    color: white;
+    cursor: pointer;
+    border-radius: 10px;
+}
+
+/* CAR SECTIONS */
+.cars-section {
+    padding: 80px 20px;
+    text-align: center;
+}
+
+.light {
+    background: #1c1c1c;
+}
+
+.car-grid {
+    margin-top: 40px;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 30px;
+}
+
+.car-card {
+    background: #222;
+    padding: 20px;
+    border-radius: 10px;
+    transition: 0.3s;
+}
+
+.car-card:hover {
+    transform: translateY(-10px);
+    background: #333;
+}
+
+.car-card img {
+    width: 100%;
+    border-radius: 8px;
+}
+
+.car-card h3 {
+    margin: 15px 0;
+}
+
+.car-card p {
+    color: red;
+    font-weight: bold;
+}
+
+.car-card button {
+    margin-top: 10px;
+    padding: 10px 20px;
+    background: red;
+    border: none;
+    color: white;
+    cursor: pointer;
+    border-radius: 10px;
+}
+
+/* TESTIMONIALS */
+.testimonials {
+    padding: 80px 20px;
+    background: #1a1a1a;
+    text-align: center;
+}
+
+.testimonial-grid {
+    margin-top: 40px;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px;
+}
+
+.testimonial {
+    background: #222;
+    padding: 30px;
+    border-radius: 8px;
+}
+
+/* CTA */
+.cta {
+    padding: 100px 20px;
+    text-align: center;
+    background: linear-gradient(to right, red, darkred);
+}
+
+.cta button {
+    padding: 15px 35px;
+    font-size: 18px;
+    border: none;
+    background: black;
+    color: white;
+    cursor: pointer;
+    border-radius: 10px;
+}
+</style>
+</head>
+<body>
+
+<!-- HERO SHOP SECTION -->
+<section class="hero">
+    <h1>THE WORLD'S LARGEST CAR SHOP</h1>
+    <p>Explore thousands of premium, luxury, electric and sports cars worldwide.</p>
+    <a href="llll.html"><button>Start Shopping</button></a>
+</section>
+
+<!-- FILTER SECTION -->
+<section class="filters">
+    <h2>Find Your Perfect Car</h2>
+    <div class="filter-grid">
+        <select><option>bugati</option><option>ferrari</option><option>Corola</option></select>
+        <select><option><i>Sport Car</i></option><option>jeep</option><option>Langrozer</option></select>
+        <select><option>4matic</option><option>lanbogini</option></select>
+        <select><option>rolls roys</option><option>golf</option></select>
+        <button class="search-btn">Search Cars</button>
+    </div>
+</section>
+
+<!-- FEATURED SUPERCARS -->
+<section class="cars-section">
+    <h2>🔥 Featured Supercars</h2>
+    <div class="car-grid">
+        <div class="car-card">
+            <img src="/pic/wes-tindel-QHhrqcDmdYo-unsplash.jpg">
+            <h3>Lamborghini Aventador</h3>
+            <p>₦,450,000000</p>
+            <a href="la.html"><button>View Details</button></a>
+        </div>
+        <div class="car-card">
+            <img src="/pic/tim-meyer-b43180L_j7U-unsplash.jpg">
+            <h3>Ferrari SF90</h3>
+            <p>₦,520,000000</p>
+            <a href="bvbcbcbcbc.html"><button>View Details</button></a>
+        </div>
+        <div class="car-card">
+            <img src="/pic/flavien-LgruOWeSDLs-unsplash.jpg">
+            <h3>Bugatti Chiron</h3>
+            <p>₦,3,000,000000</p>
+            <a href="bt.html"><button>View Details</button></a>
+        </div>
+    </div>
+</section>
+
+<!-- LUXURY SEDANS -->
+<section class="cars-section light">
+    <h2>✨ Luxury Sedans</h2>
+    <div class="car-grid">
+        <div class="car-card">
+            <img src="/pic/gabriel-sollmann-uzNCt8wmnPw-unsplash.jpg">
+            <h3>Mercedes S-Class</h3>
+            <p>₦,120,000000</p>
+            <a href="mc.html"><button>View Details</button></a>
+        </div>
+        <div class="car-card">
+            <img src="/pic/akbar-nemati-fZJwjgAfvbs-unsplash.jpg">
+            <h3>BMW 7 Series</h3>
+            <p>₦,105,000000</p>
+            <a href="b7s.html"><button>View Details</button></a>
+        </div>
+        <div class="car-card">
+            <img src="/pic/teddy-o-boRipuUYRxo-unsplash.jpg">
+            <h3>Audi A8</h3>
+            <p>₦,98,000000</p>
+            <a href="AA.html"><button>View Details</button></a>
+        </div>
+    </div>
+</section>
+
+<!-- SUV COLLECTION -->
+<section class="cars-section">
+    <h2>🚙 SUV Collection</h2>
+    <div class="car-grid">
+        <div class="car-card">
+            <img src="/pic/parsa-foroughi-kD858yV-GME-unsplash.jpg">
+            <h3>Range Rover Sport</h3>
+            <p>₦,95,000000</p>
+            <a href="rrs.html"><button>View Details</button></a>
+        </div>
+        <div class="car-card">
+            <img src="/pic/abolfazl-raghebi-qdq1ptUnYaw-unsplash.jpg">
+            <h3>Toyota Land Cruiser</h3>
+            <p>₦,85,000000</p>
+            <a href="tlc.html"><button>View Details</button></a>
+        </div>
+        <div class="car-card">
+            <img src="/pic/haryad-photography-2yBawNkiAbc-unsplash.jpg">
+            <h3>Ford Explorer</h3>
+            <p>₦,55,000000</p>
+            <a href="fx.html"><button>View Details</button></a>
+        </div>
+    </div>
+</section>
+
+<!-- ELECTRIC VEHICLES -->
+<section class="cars-section light">
+    <h2>⚡ Electric Vehicles</h2>
+    <div class="car-grid">
+        <div class="car-card">
+            <img src="/pic/jp-valery-Qm_n6aoYzDs-unsplash.jpg">
+            <h3>Tesla Model S</h3>
+            <p>₦89,000000</p>
+            <a href="tms.html"><button>View Details</button></a>
+        </div>
+        <div class="car-card">
+            <img src="/pic/samuel-hagger-Zn3Fnrt5dvk-unsplash.jpg">
+            <h3>Porsche Taycan</h3>
+            <p>₦150,000000</p>
+            <a href="pt.html"><button>View Details</button></a>
+        </div>
+        <div class="car-card">
+            <img src="/pic/vadym-kudriavtsev-O5elY4MQXCk-unsplash.jpg">
+            <h3>BMW i7</h3>
+            <p>₦140,000000</p>
+            <a href="b7.html"><button>View Details</button></a>
+        </div>
+    </div>
+</section>
+
+<!-- TESTIMONIALS -->
+<section class="testimonials">
+    <h2>What Our Customers Say</h2>
+    <div class="testimonial-grid">
+        <div class="testimonial">“Best car buying experience ever!”</div>
+        <div class="testimonial">“Huge collection and great prices.”</div>
+        <div class="testimonial">“Fast delivery and premium service.”</div>
+    </div>
+</section>
+
+<!-- BIG CTA -->
+<section class="cta">
+    <h2>Ready to Drive Your Dream Car?</h2>
+    <p>Thousands of cars available worldwide.</p>
+    <button>Shop Now</button>
+</section>
+
+</body>
+</html>
